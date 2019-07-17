@@ -30,6 +30,8 @@ If there is no problem with the library itself try asking on Stackoverflow or so
 
 ## So how does this thing work?
 
-For the most up to date documentation look [here](https://godoc.org/github.com/noah1510/signalprotocol).
 To keep the doc up to date I only document the code directly so I'm afraid you have to go there for now.
+
+Soon available:
+For the most up to date documentation look [here](https://godoc.org/github.com/noah1510/signalprotocol).
 
