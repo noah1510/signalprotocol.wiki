@@ -11,7 +11,7 @@ That's all there is to it ;P
 
 At the moment the followng features are included:
 * X25519 Keyexchange
-* X3DH using X25519 (Extended Triple Diffie-Hellman) (work in progress)
+* X3DH using X25519 (Extended Triple Diffie-Hellman)
 
 Features to follow:
 * Double Ratchet Algorithm
@@ -32,6 +32,5 @@ If there is no problem with the library itself try asking on Stackoverflow or so
 
 To keep the doc up to date I only document the code directly so I'm afraid you have to go there for now.
 
-Soon available:
 For the most up to date documentation look [here](https://godoc.org/github.com/noah1510/signalprotocol).
 
