@@ -22,7 +22,7 @@ Features to follow:
 
 First search if other people had the same or a similar problem and try suggested solutions.
 
-If this does not help you can run `go test github.com/noah1510/signalprotocol/*` to test if there is any issue with the library on your device.
+If this does not help you can run `go test github.com/noah1510/signalprotocol/./...` to test if there is any issue with the library on your device.
 In case there is a failing test please open an issue and share the test result there.
 I will try to fix it ASAP (could still take a while though).
 
