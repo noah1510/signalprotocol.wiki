@@ -12,9 +12,9 @@ That's all there is to it ;P
 At the moment the followng features are included:
 * X25519 Keyexchange
 * X3DH using X25519 (Extended Triple Diffie-Hellman)
+* Double Ratchet Algorithm
 
 Features to follow:
-* Double Ratchet Algorithm
 * X3DH using X448
 * (if needed) X448 Keyexchange
 
